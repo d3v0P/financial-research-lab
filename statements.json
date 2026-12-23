@@ -1,0 +1,4 @@
+[
+ {"source_id":"FS-2024","entity":"Northstar Components (fictional)","period_end":"2024-12-31","period_type":"FY","currency":"USD","unit":"millions","revenue":1000,"gross_profit":340,"operating_income":150,"net_income":100,"ebitda":200,"operating_cash_flow":160,"capital_expenditure":70,"debt":350,"cash":100,"current_assets":300,"current_liabilities":200},
+ {"source_id":"FS-2025","entity":"Northstar Components (fictional)","period_end":"2025-12-31","period_type":"FY","currency":"USD","unit":"millions","revenue":1150,"gross_profit":414,"operating_income":184,"net_income":123,"ebitda":237,"operating_cash_flow":200,"capital_expenditure":85,"debt":360,"cash":130,"current_assets":340,"current_liabilities":210}
+]

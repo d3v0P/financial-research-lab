@@ -1,0 +1,5 @@
+[
+ {"id":"EC-01","kind":"earnings transcript","date":"2026-02-12","title":"Fictional Northstar FY25 earnings call","text":"Demand from data centre customers increased during the year, supported by order backlog. Management expects capacity expansion to support shipments in the following year. Higher input costs remain a potential source of margin pressure. Customer concentration remains elevated in the industrial segment."},
+ {"id":"MAC-01","kind":"macroeconomic update","date":"2026-02-10","title":"Fictional macro monitoring note","text":"The central bank held its policy rate steady as inflation remained above target. Manufacturing PMI improved in the latest survey. Higher rates could increase refinancing costs for leveraged issuers."},
+ {"id":"IND-01","kind":"industry report","date":"2026-02-09","title":"Fictional industrial components outlook","text":"New product launches and automation may support demand for specialised components. Export controls create regulatory uncertainty for international suppliers. Supply disruption could delay deliveries."}
+]

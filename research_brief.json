@@ -1,0 +1,203 @@
+{
+  "dataset": "synthetic illustrative demo; not investment advice",
+  "company": "Northstar Components (fictional)",
+  "current_statement": "FS-2025",
+  "prior_statement": "FS-2024",
+  "metrics": {
+    "revenue": 1150,
+    "gross_margin": 0.36,
+    "operating_margin": 0.16,
+    "net_margin": 0.10695652173913044,
+    "fcf": 115,
+    "fcf_margin": 0.1,
+    "net_debt": 230,
+    "net_debt_to_ebitda": 0.9704641350210971,
+    "current_ratio": 1.619047619047619,
+    "revenue_growth": 0.15,
+    "operating_margin_change": 0.010000000000000009,
+    "fcf_growth": 0.2777777777777778
+  },
+  "evidence": [
+    {
+      "category": "growth driver",
+      "theme": "Demand / volume",
+      "excerpt": "Demand from data centre customers increased during the year, supported by order backlog.",
+      "source_id": "EC-01",
+      "kind": "earnings transcript",
+      "date": "2026-02-12",
+      "passage": 1
+    },
+    {
+      "category": "growth driver",
+      "theme": "Expansion",
+      "excerpt": "Management expects capacity expansion to support shipments in the following year.",
+      "source_id": "EC-01",
+      "kind": "earnings transcript",
+      "date": "2026-02-12",
+      "passage": 2
+    },
+    {
+      "category": "investment risk",
+      "theme": "Margin pressure",
+      "excerpt": "Higher input costs remain a potential source of margin pressure.",
+      "source_id": "EC-01",
+      "kind": "earnings transcript",
+      "date": "2026-02-12",
+      "passage": 3
+    },
+    {
+      "category": "investment risk",
+      "theme": "Execution / concentration",
+      "excerpt": "Customer concentration remains elevated in the industrial segment.",
+      "source_id": "EC-01",
+      "kind": "earnings transcript",
+      "date": "2026-02-12",
+      "passage": 4
+    },
+    {
+      "category": "macro context",
+      "theme": "Monetary policy",
+      "excerpt": "The central bank held its policy rate steady as inflation remained above target.",
+      "source_id": "MAC-01",
+      "kind": "macroeconomic update",
+      "date": "2026-02-10",
+      "passage": 1
+    },
+    {
+      "category": "macro context",
+      "theme": "Inflation / activity",
+      "excerpt": "The central bank held its policy rate steady as inflation remained above target.",
+      "source_id": "MAC-01",
+      "kind": "macroeconomic update",
+      "date": "2026-02-10",
+      "passage": 1
+    },
+    {
+      "category": "macro context",
+      "theme": "Inflation / activity",
+      "excerpt": "Manufacturing PMI improved in the latest survey.",
+      "source_id": "MAC-01",
+      "kind": "macroeconomic update",
+      "date": "2026-02-10",
+      "passage": 2
+    },
+    {
+      "category": "investment risk",
+      "theme": "Funding / rates",
+      "excerpt": "Higher rates could increase refinancing costs for leveraged issuers.",
+      "source_id": "MAC-01",
+      "kind": "macroeconomic update",
+      "date": "2026-02-10",
+      "passage": 3
+    },
+    {
+      "category": "growth driver",
+      "theme": "Demand / volume",
+      "excerpt": "New product launches and automation may support demand for specialised components.",
+      "source_id": "IND-01",
+      "kind": "industry report",
+      "date": "2026-02-09",
+      "passage": 1
+    },
+    {
+      "category": "growth driver",
+      "theme": "Expansion",
+      "excerpt": "New product launches and automation may support demand for specialised components.",
+      "source_id": "IND-01",
+      "kind": "industry report",
+      "date": "2026-02-09",
+      "passage": 1
+    },
+    {
+      "category": "growth driver",
+      "theme": "Efficiency",
+      "excerpt": "New product launches and automation may support demand for specialised components.",
+      "source_id": "IND-01",
+      "kind": "industry report",
+      "date": "2026-02-09",
+      "passage": 1
+    },
+    {
+      "category": "investment risk",
+      "theme": "Regulation / trade",
+      "excerpt": "Export controls create regulatory uncertainty for international suppliers.",
+      "source_id": "IND-01",
+      "kind": "industry report",
+      "date": "2026-02-09",
+      "passage": 2
+    },
+    {
+      "category": "investment risk",
+      "theme": "Execution / concentration",
+      "excerpt": "Supply disruption could delay deliveries.",
+      "source_id": "IND-01",
+      "kind": "industry report",
+      "date": "2026-02-09",
+      "passage": 3
+    }
+  ],
+  "etf_benchmark": {
+    "start": "2024-01-31",
+    "end": "2025-12-31",
+    "months": 24,
+    "benchmark": "DEMO_INDEX",
+    "excluded": [
+      "DEMOD"
+    ],
+    "peers": [
+      {
+        "ticker": "DEMOA",
+        "expense_ratio": 0.0008,
+        "aum_millions": 2800,
+        "annualized_return": 0.12923196416777355,
+        "annualized_volatility": 0.06279271627658183,
+        "max_drawdown": -0.025980000000000003,
+        "tracking_difference": -0.0010713373230308854,
+        "tracking_error": 0.0003538606947717524,
+        "holdings_overlap": 1.0
+      },
+      {
+        "ticker": "DEMOB",
+        "expense_ratio": 0.0015,
+        "aum_millions": 1500,
+        "annualized_return": 0.12843064866550286,
+        "annualized_volatility": 0.0627430924658158,
+        "max_drawdown": -0.025889999999999858,
+        "tracking_difference": -0.0018726528253015795,
+        "tracking_error": 0.0008846517369293813,
+        "holdings_overlap": 0.9600000000000001
+      },
+      {
+        "ticker": "DEMOC",
+        "expense_ratio": 0.0022,
+        "aum_millions": 600,
+        "annualized_return": 0.12695979484573897,
+        "annualized_volatility": 0.06269792313320587,
+        "max_drawdown": -0.02585000000000004,
+        "tracking_difference": -0.0033435066450654694,
+        "tracking_error": 0.001415442779087011,
+        "holdings_overlap": 0.85
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "EC-01",
+      "kind": "earnings transcript",
+      "date": "2026-02-12",
+      "title": "Fictional Northstar FY25 earnings call"
+    },
+    {
+      "id": "MAC-01",
+      "kind": "macroeconomic update",
+      "date": "2026-02-10",
+      "title": "Fictional macro monitoring note"
+    },
+    {
+      "id": "IND-01",
+      "kind": "industry report",
+      "date": "2026-02-09",
+      "title": "Fictional industrial components outlook"
+    }
+  ]
+}

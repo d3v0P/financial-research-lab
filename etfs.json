@@ -1,0 +1,6 @@
+[
+ {"ticker":"DEMOA","asset_class":"equity","region":"global developed","style":"broad market","currency":"USD","benchmark":"DEMO_INDEX","return_basis":"net total return USD","expense_ratio":0.0008,"aum_millions":2800,"holdings_as_of":"2025-12-31"},
+ {"ticker":"DEMOB","asset_class":"equity","region":"global developed","style":"broad market","currency":"USD","benchmark":"DEMO_INDEX","return_basis":"net total return USD","expense_ratio":0.0015,"aum_millions":1500,"holdings_as_of":"2025-12-31"},
+ {"ticker":"DEMOC","asset_class":"equity","region":"global developed","style":"broad market","currency":"USD","benchmark":"DEMO_INDEX","return_basis":"net total return USD","expense_ratio":0.0022,"aum_millions":600,"holdings_as_of":"2025-12-31"},
+ {"ticker":"DEMOD","asset_class":"equity","region":"global emerging","style":"broad market","currency":"USD","benchmark":"EM_INDEX","return_basis":"net total return USD","expense_ratio":0.0018,"aum_millions":900,"holdings_as_of":"2025-12-31"}
+]
