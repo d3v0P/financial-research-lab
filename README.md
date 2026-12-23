@@ -1,5 +1,9 @@
 # Financial Research Lab
 
+**[Launch the ETF Research Terminal](https://d3v0p.github.io/financial-research-lab/)** · [Dashboard documentation](DASHBOARD.md)
+
+The interactive dashboard uses dated issuer observations for nine real ETFs, with optional Twelve Data quote and historical-price connectivity, peer screening, portfolio stress testing and downloadable research briefs. The original Python demonstration below retains its synthetic fixtures for reproducible tests.
+
 **A reproducible Python portfolio for investment research, financial statement analysis and ETF peer benchmarking.**
 
 This project turns structured statements, earnings-call text, macroeconomic commentary and industry reports into an evidence-linked investment research brief. A separate ETF analytics module evaluates like-for-like funds using common return windows, cost, risk and holdings overlap.
