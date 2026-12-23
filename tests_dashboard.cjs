@@ -1,0 +1,14 @@
+const assert=require("node:assert/strict"),A=require("./analytics.js"),{universe}=require("./universe.js");
+const approx=(x,y)=>assert.ok(Math.abs(x-y)<1e-7,x+" != "+y);
+const shocks={us:-10,intl:-15,rate:100,credit:100,crypto:-40,gold:5};
+const limits={crypto:5,single:60,liquid:5,direct:false};
+const r=A.allocation([{ticker:"IVV",current:60,target:50},{ticker:"AGG",current:35,target:40},{ticker:"BTC",current:5,target:10}],universe,100000,10,shocks,limits);
+approx(r.shock,-5-2.276-4);approx(r.gross,20000);approx(r.turnover,10);approx(r.cost,20);approx(r.fee,.027);approx(r.feeCoverage,90);assert.equal(r.checks[0].pass,false);assert.equal(r.checks[3].pass,false);
+assert.throws(()=>A.allocation([{ticker:"IVV",current:80,target:100}],universe,100000,0,shocks,limits));
+approx(A.scenario(universe.find(a=>a.ticker==="LQD"),shocks),-15.16);
+const x=new Map([["2026-12-14",100],["2026-12-15",110],["2026-12-16",100],["2026-12-17",120]]);
+const y=new Map([["2026-12-14",50],["2026-12-15",55],["2026-12-16",50],["2026-12-17",60]]);
+const h=A.historical([x,y],[50,50],252,0,false);approx(h.total,20);approx(h.drawdown,-100/11);approx(h.contrib[0],50);approx(h.contrib[1],50);approx(h.corr[0][1],1);assert.equal(h.var95,null);
+const p=A.relative([x,y],252,0,false);approx(p.tracking,0);approx(p.beta,1);assert.equal(p.information,null);
+assert.equal(universe.length,19);assert.equal(new Set(universe.map(f=>f.ticker)).size,19);
+console.log("Dashboard analytics tests passed.");
