@@ -1,8 +1,8 @@
 # Financial Research Lab
 
-**[Launch the ETF Research Terminal](https://d3v0p.github.io/financial-research-lab/)** · [Dashboard documentation](DASHBOARD.md)
+**[Launch the Adviser Research Workstation](https://d3v0p.github.io/financial-research-lab/)** · [Dashboard documentation](DASHBOARD.md)
 
-The interactive dashboard uses dated issuer observations for nine real ETFs, with optional Twelve Data quote and historical-price connectivity, peer screening, portfolio stress testing and downloadable research briefs. The original Python demonstration below retains its synthetic fixtures for reproducible tests.
+The cross-asset workstation covers 19 real instruments: 15 listed ETFs/ETPs and four spot digital assets. It integrates dated issuer and macro observations, public Coinbase spot quote and price-history feeds, optional Twelve Data listed-market connectivity, model allocations, mandate checks, rebalancing, stress attribution, historical risk and downloadable adviser briefs. The original Python demonstration below retains synthetic fixtures for reproducible tests.
 
 **A reproducible Python portfolio for investment research, financial statement analysis and ETF peer benchmarking.**
 
